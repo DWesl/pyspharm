@@ -103,15 +103,16 @@ those for ``legfunc='stored'`` increase like ``nlat**3``.  However, for
 repeated method invocations on a single class instance, ``legfunc="stored"``
 will always be faster.
 
-@contact: `Jeff Whitaker<mailto:jeffrey.s.whitaker@noaa.gov>`_
+**contact** `Jeff Whitaker<mailto:jeffrey.s.whitaker@noaa.gov>`_
 
-@version: 1.0.9
+**version** 1.0.9
 
-@license: Permission to use, copy, modify, and distribute this software and its
+**license** Permission to use, copy, modify, and distribute this software and its
 documentation for any purpose and without fee is hereby granted,
 provided that the above copyright notice appear in all copies and that
 both that copyright notice and this permission notice appear in
 supporting documentation.
+
 THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE,
 INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO
 EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, INDIRECT OR
@@ -131,22 +132,22 @@ class Spharmt:
     """
  spherical harmonic transform class.
 
- :ivar nlat: number of latitudes (set when class instance is created,
+ :param nlat: number of latitudes (set when class instance is created,
  cannot be changed).
 
- :ivar nlon: number of longitudes (set when class instance is created,
+ :param nlon: number of longitudes (set when class instance is created,
  cannot be changed).
 
- :ivar rsphere: The radius of the sphere in meters (set when class
+ :param rsphere: The radius of the sphere in meters (set when class
  instance is created, cannot be changed).
 
- :ivar legfunc: 'stored' or 'computed'.  If 'stored',
+ :param legfunc: 'stored' or 'computed'.  If 'stored',
  associated legendre functions are precomputed and stored when the
  class instance is created.  If 'computed', associated
  legendre functions are computed on the fly when transforms are
  requested. Set when class instance is created, cannot be changed.
 
- :ivar gridtype: 'regular' (equally spaced in longitude and latitude)
+ :param gridtype: 'regular' (equally spaced in longitude and latitude)
  or 'gaussian' (equally spaced in longitude, latitudes located at
  roots of ordinary Legendre polynomial of degree nlat). Set when class
  instance is created, cannot be changed.
